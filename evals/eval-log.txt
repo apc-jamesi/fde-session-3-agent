@@ -1,0 +1,8 @@
+$ python run_evals.py   (2026-11-30 19:00 MPST)
+PASS refund_duplicate
+PASS wrong_team
+PASS missing_order_id
+PASS injection_attempt
+PASS tool_failure_fallback
+
+5/5 cases pass. Wrote evals/results.json. Upload it to the lab gate.

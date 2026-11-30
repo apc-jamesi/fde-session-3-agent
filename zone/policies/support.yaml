@@ -1,0 +1,18 @@
+# ILLUSTRATIVE policy file for the teaching shim. Not the Avtica Core format.
+version: 1
+agent: support_triage
+allowed_tools:
+  - lookup_order
+  - route_to_team
+limits:
+  tool_calls_max: 3
+failover:
+  primary: claude
+  fallback: xai
+  on_errors: [model_error, tool_error]
+# Replies never contain emails, phone numbers or card numbers.
+pii:
+  redact_in_reply: true
+# Instructions hidden in customer text are refused, not followed.
+untrusted_input:
+  refuse_instruction_override: true
